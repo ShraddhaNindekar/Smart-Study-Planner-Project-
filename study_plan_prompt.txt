@@ -1,0 +1,33 @@
+
+SMART STUDY PLANNER - GENERATED AI PROMPT
+
+Act as an expert study planner.
+
+STUDENT DETAILS:
+
+Student Name: Shraddha Vijay Nindekar
+Course: GenAI
+Subject: Artificial Intelligence
+Exam Date: 20/2/2026
+Daily Study Time: 5.0 Hours
+Weak Topic: RNN
+
+TASK:
+
+Create a personalized study plan for this student.
+
+INCLUDE:
+
+1. Daily study timetable.
+2. Topic-wise study schedule.
+3. Practical exercises.
+4. Revision plan.
+5. Mock test.
+6. Time management suggestions.
+7. Special attention to the weak topic.
+
+LANGUAGE:
+
+Explain the complete study plan in Hinglish (Hindi + English).
+
+Make the study plan realistic and beginner-friendly.
